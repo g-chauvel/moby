@@ -153,7 +153,7 @@ func loadTLSConfig(d string) (*tls.Config, error) {
 	}
 
 	tc := &tls.Config{
-		MinVersion: tls.VersionTLS12,
+		MinVersion: tls.VersionTLS13,
 	}
 	if len(rootCAs) > 0 {
 		systemPool, err := x509.SystemCertPool()
